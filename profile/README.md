@@ -23,6 +23,7 @@ Cadenway is organized as a collection of focused repositories. Start with the ap
 | --- | --- |
 | [Web application](https://github.com/Cadenway/cadenway-webapp) | The Angular application for working in Cadenway. |
 | [Website](https://github.com/Cadenway/cadenway-website) | The public site and legal pages. |
+| [Desktop app](https://github.com/Cadenway/cadenway-desktop) | The Tauri shell of the application for macOS, Windows, and Linux. |
 | [Design system](https://github.com/Cadenway/cadenway-design-system) | Shared Angular components, icons, design tokens, and Storybook. |
 
 ### APIs and shared foundations
@@ -56,7 +57,7 @@ Cadenway is organized as a collection of focused repositories. Start with the ap
 
 ## Built with
 
-The platform combines **Angular** and **TypeScript** on the front end with **NestJS** services. OpenAPI and AsyncAPI describe the interfaces between applications and services; PostgreSQL, NATS, and Docker Compose support the platform's service architecture and local development.
+The platform combines **Angular** and **TypeScript** on the front end with **NestJS** services, and a **Tauri** shell for the desktop app. OpenAPI and AsyncAPI describe the interfaces between applications and services; PostgreSQL, NATS, and Docker Compose support the platform's service architecture and local development.
 
 ## Getting involved
 
